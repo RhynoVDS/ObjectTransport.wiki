@@ -1,0 +1,1 @@
+Welcome to the ObjectTransport wiki! ObjectTranport aims to be a network framework that is as simple and lightweight as possible. It aims to create fluent network code with the minimal amount of lines.
