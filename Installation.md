@@ -1,4 +1,4 @@
-ObjectTransport is separated into multiple packages so that you will only have what you need.
+ObjectTransport is separated into multiple packages so that you can download what you need
 
 **Step 1: Choose your network channel**
 
