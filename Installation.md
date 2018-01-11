@@ -12,3 +12,4 @@ JSON - [Download From Nuget](https://www.nuget.org/packages/ObjectTransport.JSON
 
 Protobuf - [Download From Nuget](https://www.nuget.org/packages/ObjectTransport.Protobuf/0.2.0)
 
+After following these steps, your all ready to go!
